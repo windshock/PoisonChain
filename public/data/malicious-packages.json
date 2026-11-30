@@ -10,7 +10,7 @@
     "NuGet": 790,
     "crates.io": 22
   },
-  "generated_at": "2026-11-29T02:53:15+00:00",
+  "generated_at": "2026-11-30T03:11:10+00:00",
   "_comment": "Single source of truth for malicious packages (npm, PyPI, and more) tracked by PoisonChain. campaigns.<id>.kind: 'incident' = single coordinated attack with bounded attack_window and (usually) an attributed actor — valid target for campaign-specific analyzers like scripts/canisterworm_analysis.py. 'catalog' = continuous-import bucket (e.g. datadog_auto) or meta placeholder — NOT a real campaign. Generic SSOT-driven scanners consume both kinds the same way; IOC matchers should skip catalogs because there is no shared attack_window or actor. category: 'compromised_legitimate' = legitimate package whose specific versions were hijacked; 'malicious_intent' = package was malicious from the start (typosquat etc.). confidence (optional): 'confirmed' = machine-readable advisory (OSV/GHSA/Datadog) or authoritative listing combined with npm registry takedown; 'suspected' = secondary source (e.g. KISA) lists the package but upstream postmortem / OSV does not confirm — scanners surface these in a lower-severity section. npm_status (optional): 'exists' | 'not_found' | 'unknown' — registry presence; 'not_found' may indicate post-incident unpublish. datadog_added: earliest date the package appeared in the Datadog dataset (ZIP filename prefix). version_dates: {version: 'YYYY-MM-DD'} maps each version to its Datadog discovery date. For Nexus/lockfile scans, malicious_intent packages are inherently dangerous by name, while compromised_legitimate packages are only dangerous at specific listed versions.",
   "categories": {
     "compromised_legitimate": "Legitimate npm package whose maintainer account was hijacked. Only specific versions are malicious; the package name itself remains in use.",
@@ -44320,7 +44320,14 @@
       "version_dates": {
         "1.0.0": "2025-07-23"
       },
-      "datadog_added": "2025-07-23"
+      "datadog_added": "2025-07-23",
+      "osv_advisories": [
+        "MAL-2026-20612"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20612"
+      ],
+      "confidence": "confirmed"
     },
     {
       "name": "apache-httpclient4",
@@ -44334,7 +44341,14 @@
       "version_dates": {
         "1.0.0": "2025-07-23"
       },
-      "datadog_added": "2025-07-23"
+      "datadog_added": "2025-07-23",
+      "osv_advisories": [
+        "MAL-2026-20613"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20613"
+      ],
+      "confidence": "confirmed"
     },
     {
       "name": "apache-httpclient6",
@@ -55511,7 +55525,14 @@
         "1.4.4": "2025-11-23",
         "1.4.5": "2025-11-23"
       },
-      "datadog_added": "2025-11-23"
+      "datadog_added": "2025-11-23",
+      "osv_advisories": [
+        "MAL-2026-20619"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20619"
+      ],
+      "confidence": "confirmed"
     },
     {
       "name": "brightlineelectr2",
@@ -55525,7 +55546,14 @@
       "version_dates": {
         "1.4.4": "2025-11-23"
       },
-      "datadog_added": "2025-11-23"
+      "datadog_added": "2025-11-23",
+      "osv_advisories": [
+        "MAL-2026-20620"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20620"
+      ],
+      "confidence": "confirmed"
     },
     {
       "name": "brightlineelectr4",
@@ -55539,7 +55567,14 @@
       "version_dates": {
         "1.4.4": "2025-11-24"
       },
-      "datadog_added": "2025-11-24"
+      "datadog_added": "2025-11-24",
+      "osv_advisories": [
+        "MAL-2026-20622"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20622"
+      ],
+      "confidence": "confirmed"
     },
     {
       "name": "brilliant_crow_z3n",
@@ -109335,7 +109370,14 @@
         "2.8.7": "2025-07-22",
         "2.8.9": "2025-07-28"
       },
-      "datadog_added": "2025-07-22"
+      "datadog_added": "2025-07-22",
+      "osv_advisories": [
+        "MAL-2026-20615"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20615"
+      ],
+      "confidence": "confirmed"
     },
     {
       "name": "grammy-tool",
@@ -182583,7 +182625,14 @@
         "1.3.21": "2025-10-17",
         "1.3.22": "2025-10-17"
       },
-      "datadog_added": "2025-07-01"
+      "datadog_added": "2025-07-01",
+      "osv_advisories": [
+        "MAL-2026-20671"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20671"
+      ],
+      "confidence": "confirmed"
     },
     {
       "name": "session-expire",
@@ -184531,6 +184580,7 @@
         "1.3.6",
         "1.3.7",
         "1.3.8",
+        "1.4.0",
         "1.4.1",
         "1.4.2",
         "1.4.3",
@@ -184575,7 +184625,14 @@
         "1.4.3": "2025-09-05",
         "2.0.0": "2025-09-03"
       },
-      "datadog_added": "2025-09-03"
+      "datadog_added": "2025-09-03",
+      "osv_advisories": [
+        "MAL-2026-20627"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20627"
+      ],
+      "confidence": "confirmed"
     },
     {
       "name": "significant_butterfly-appteadev",
@@ -230746,7 +230803,14 @@
       "version_dates": {
         "0.1.0": "2023-05-15"
       },
-      "datadog_added": "2023-05-15"
+      "datadog_added": "2023-05-15",
+      "osv_advisories": [
+        "MAL-2026-20750"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20750"
+      ],
+      "confidence": "confirmed"
     },
     {
       "name": "boogishell",
@@ -230760,7 +230824,14 @@
       "version_dates": {
         "0.1.0": "2023-05-15"
       },
-      "datadog_added": "2023-05-15"
+      "datadog_added": "2023-05-15",
+      "osv_advisories": [
+        "MAL-2026-20751"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20751"
+      ],
+      "confidence": "confirmed"
     },
     {
       "name": "boogishell2",
@@ -230774,7 +230845,14 @@
       "version_dates": {
         "0.1.0": "2023-05-15"
       },
-      "datadog_added": "2023-05-15"
+      "datadog_added": "2023-05-15",
+      "osv_advisories": [
+        "MAL-2026-20752"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20752"
+      ],
+      "confidence": "confirmed"
     },
     {
       "name": "boogishell3",
@@ -230788,7 +230866,14 @@
       "version_dates": {
         "0.1.0": "2023-05-15"
       },
-      "datadog_added": "2023-05-15"
+      "datadog_added": "2023-05-15",
+      "osv_advisories": [
+        "MAL-2026-20753"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20753"
+      ],
+      "confidence": "confirmed"
     },
     {
       "name": "boogishell4",
@@ -230802,7 +230887,14 @@
       "version_dates": {
         "0.1.0": "2023-05-15"
       },
-      "datadog_added": "2023-05-15"
+      "datadog_added": "2023-05-15",
+      "osv_advisories": [
+        "MAL-2026-20754"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20754"
+      ],
+      "confidence": "confirmed"
     },
     {
       "name": "boogishell5",
@@ -244144,7 +244236,14 @@
       "version_dates": {
         "0.1.0": "2023-05-15"
       },
-      "datadog_added": "2023-05-15"
+      "datadog_added": "2023-05-15",
+      "osv_advisories": [
+        "MAL-2026-20755"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20755"
+      ],
+      "confidence": "confirmed"
     },
     {
       "name": "myshellcode3",
@@ -244172,7 +244271,14 @@
       "version_dates": {
         "0.1.0": "2023-05-15"
       },
-      "datadog_added": "2023-05-15"
+      "datadog_added": "2023-05-15",
+      "osv_advisories": [
+        "MAL-2026-20756"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20756"
+      ],
+      "confidence": "confirmed"
     },
     {
       "name": "myshit12223",
@@ -251542,7 +251648,14 @@
       "version_dates": {
         "0.1.0": "2023-05-15"
       },
-      "datadog_added": "2023-05-15"
+      "datadog_added": "2023-05-15",
+      "osv_advisories": [
+        "MAL-2026-20757"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20757"
+      ],
+      "confidence": "confirmed"
     },
     {
       "name": "saazszxcdz",
@@ -251570,7 +251683,14 @@
       "version_dates": {
         "0.1.0": "2023-05-15"
       },
-      "datadog_added": "2023-05-15"
+      "datadog_added": "2023-05-15",
+      "osv_advisories": [
+        "MAL-2026-20758"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20758"
+      ],
+      "confidence": "confirmed"
     },
     {
       "name": "safecheckit",
@@ -254283,7 +254403,14 @@
       "version_dates": {
         "0.1.0": "2023-05-15"
       },
-      "datadog_added": "2023-05-15"
+      "datadog_added": "2023-05-15",
+      "osv_advisories": [
+        "MAL-2026-20759"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20759"
+      ],
+      "confidence": "confirmed"
     },
     {
       "name": "shellapp1",
@@ -254297,7 +254424,14 @@
       "version_dates": {
         "0.1.0": "2023-05-15"
       },
-      "datadog_added": "2023-05-15"
+      "datadog_added": "2023-05-15",
+      "osv_advisories": [
+        "MAL-2026-20760"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20760"
+      ],
+      "confidence": "confirmed"
     },
     {
       "name": "shenghuo2-getshell",
@@ -260522,7 +260656,14 @@
       "version_dates": {
         "0.1.0": "2023-05-15"
       },
-      "datadog_added": "2023-05-15"
+      "datadog_added": "2023-05-15",
+      "osv_advisories": [
+        "MAL-2026-20761"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20761"
+      ],
+      "confidence": "confirmed"
     },
     {
       "name": "xxxxssss",
@@ -260536,7 +260677,14 @@
       "version_dates": {
         "0.1.0": "2023-05-15"
       },
-      "datadog_added": "2023-05-15"
+      "datadog_added": "2023-05-15",
+      "osv_advisories": [
+        "MAL-2026-20762"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20762"
+      ],
+      "confidence": "confirmed"
     },
     {
       "name": "youhans",
@@ -260713,7 +260861,14 @@
       "version_dates": {
         "0.0.1": "2023-05-16"
       },
-      "datadog_added": "2023-05-16"
+      "datadog_added": "2023-05-16",
+      "osv_advisories": [
+        "MAL-2026-20763"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20763"
+      ],
+      "confidence": "confirmed"
     },
     {
       "name": "zydnitro",
@@ -688442,6 +688597,302 @@
         "https://osv.dev/vulnerability/MAL-2026-20745"
       ],
       "notes": "Imported from OSV advisory."
+    },
+    {
+      "name": "prefix-script-engine-batch",
+      "ecosystem": "npm",
+      "category": "compromised_legitimate",
+      "campaign": "osv_auto",
+      "source": "osv_advisory",
+      "confidence": "confirmed",
+      "malicious_versions": [
+        "1.0.0"
+      ],
+      "osv_advisories": [
+        "MAL-2026-20709"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20709"
+      ],
+      "notes": "Imported from OSV advisory."
+    },
+    {
+      "name": "garaya-jiklop",
+      "ecosystem": "npm",
+      "category": "compromised_legitimate",
+      "campaign": "osv_auto",
+      "source": "osv_advisory",
+      "confidence": "confirmed",
+      "malicious_versions": [
+        "1.0.0"
+      ],
+      "osv_advisories": [
+        "MAL-2026-20707"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20707"
+      ],
+      "notes": "Imported from OSV advisory."
+    },
+    {
+      "name": "@whuthj/dsh-frpc-darwin-arm64",
+      "ecosystem": "npm",
+      "category": "compromised_legitimate",
+      "campaign": "osv_auto",
+      "source": "osv_advisory",
+      "confidence": "confirmed",
+      "malicious_versions": [
+        "0.72.0-test.1"
+      ],
+      "osv_advisories": [
+        "MAL-2026-20768"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20768"
+      ],
+      "notes": "Imported from OSV advisory."
+    },
+    {
+      "name": "nxxpi-session",
+      "ecosystem": "npm",
+      "category": "compromised_legitimate",
+      "campaign": "osv_auto",
+      "source": "osv_advisory",
+      "confidence": "confirmed",
+      "malicious_versions": [
+        "1.17.12"
+      ],
+      "osv_advisories": [
+        "MAL-2026-20670"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20670"
+      ],
+      "notes": "Imported from OSV advisory."
+    },
+    {
+      "name": "brightlineelectr3",
+      "ecosystem": "npm",
+      "category": "compromised_legitimate",
+      "campaign": "osv_auto",
+      "source": "osv_advisory",
+      "confidence": "confirmed",
+      "malicious_versions": [
+        "1.4.4"
+      ],
+      "osv_advisories": [
+        "MAL-2026-20621"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20621"
+      ],
+      "notes": "Imported from OSV advisory."
+    },
+    {
+      "name": "signals-embed-sss",
+      "ecosystem": "npm",
+      "category": "compromised_legitimate",
+      "campaign": "osv_auto",
+      "source": "osv_advisory",
+      "confidence": "confirmed",
+      "malicious_versions": [
+        "1.4.3",
+        "1.4.4"
+      ],
+      "osv_advisories": [
+        "MAL-2026-20628"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20628"
+      ],
+      "notes": "Imported from OSV advisory."
+    },
+    {
+      "name": "dew-baileys",
+      "ecosystem": "npm",
+      "category": "compromised_legitimate",
+      "campaign": "osv_auto",
+      "source": "osv_advisory",
+      "confidence": "confirmed",
+      "malicious_versions": [
+        "1.0.0",
+        "3.0.4",
+        "3.0.5",
+        "3.0.6",
+        "3.0.7",
+        "3.0.8",
+        "3.0.9",
+        "3.1.0",
+        "3.1.1"
+      ],
+      "osv_advisories": [
+        "MAL-2026-20662"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20662"
+      ],
+      "notes": "Imported from OSV advisory."
+    },
+    {
+      "name": "@fadeldev/libsignal-node",
+      "ecosystem": "npm",
+      "category": "compromised_legitimate",
+      "campaign": "osv_auto",
+      "source": "osv_advisory",
+      "confidence": "confirmed",
+      "malicious_versions": [
+        "2.0.12"
+      ],
+      "osv_advisories": [
+        "MAL-2026-20660"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20660"
+      ],
+      "notes": "Imported from OSV advisory."
+    },
+    {
+      "name": "wechaty-puppet-bridge",
+      "ecosystem": "npm",
+      "category": "compromised_legitimate",
+      "campaign": "osv_auto",
+      "source": "osv_advisory",
+      "confidence": "confirmed",
+      "malicious_versions": [
+        "0.17.12",
+        "0.17.14",
+        "0.17.15",
+        "0.17.17"
+      ],
+      "osv_advisories": [
+        "MAL-2026-20747"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20747"
+      ],
+      "notes": "Imported from OSV advisory."
+    },
+    {
+      "name": "autoreply",
+      "ecosystem": "PyPI",
+      "category": "malicious_intent",
+      "campaign": "osv_auto",
+      "source": "osv_advisory",
+      "confidence": "confirmed",
+      "malicious_versions": [
+        "0.1.0",
+        "0.1.1",
+        "0.1.2",
+        "0.1.3",
+        "0.1.4",
+        "0.1.5",
+        "0.1.6",
+        "0.1.7",
+        "0.1.8",
+        "0.1.9",
+        "0.2.1"
+      ],
+      "osv_advisories": [
+        "MAL-2026-20749"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20749"
+      ],
+      "notes": "Imported from OSV advisory."
+    },
+    {
+      "name": "alogrithms",
+      "ecosystem": "PyPI",
+      "category": "malicious_intent",
+      "campaign": "osv_auto",
+      "source": "osv_advisory",
+      "confidence": "confirmed",
+      "malicious_versions": [
+        "1.0.0"
+      ],
+      "osv_advisories": [
+        "MAL-2026-20748"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20748"
+      ],
+      "notes": "Imported from OSV advisory."
+    },
+    {
+      "name": "InitializeCustomButton",
+      "ecosystem": "NuGet",
+      "category": "malicious_intent",
+      "campaign": "osv_auto",
+      "source": "osv_advisory",
+      "confidence": "confirmed",
+      "malicious_versions": [
+        "1.0.0"
+      ],
+      "osv_advisories": [
+        "MAL-2026-20765"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20765"
+      ],
+      "notes": "Imported from OSV advisory."
+    },
+    {
+      "name": "HappyOne.MSBuildAnalyzer",
+      "ecosystem": "NuGet",
+      "category": "malicious_intent",
+      "campaign": "osv_auto",
+      "source": "osv_advisory",
+      "confidence": "confirmed",
+      "malicious_versions": [
+        "1.2.8",
+        "1.2.9",
+        "1.3.0"
+      ],
+      "osv_advisories": [
+        "MAL-2026-20764"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20764"
+      ],
+      "notes": "Imported from OSV advisory."
+    },
+    {
+      "name": "RevertButtonIcon",
+      "ecosystem": "NuGet",
+      "category": "malicious_intent",
+      "campaign": "osv_auto",
+      "source": "osv_advisory",
+      "confidence": "confirmed",
+      "malicious_versions": [
+        "1.0.1",
+        "1.0.2",
+        "1.0.3"
+      ],
+      "osv_advisories": [
+        "MAL-2026-20766"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20766"
+      ],
+      "notes": "Imported from OSV advisory."
+    },
+    {
+      "name": "SetButtonColor",
+      "ecosystem": "NuGet",
+      "category": "malicious_intent",
+      "campaign": "osv_auto",
+      "source": "osv_advisory",
+      "confidence": "confirmed",
+      "malicious_versions": [
+        "1.0.0"
+      ],
+      "osv_advisories": [
+        "MAL-2026-20767"
+      ],
+      "references": [
+        "https://osv.dev/vulnerability/MAL-2026-20767"
+      ],
+      "notes": "Imported from OSV advisory."
     }
   ],
   "payloads": {
@@ -688454,16 +688905,16 @@
     }
   },
   "last_refresh": {
-    "datadog": "2026-11-29T02:52:42+00:00",
-    "supplemental_advisories": "2026-11-29T02:53:15+00:00",
-    "osv_malicious": "2026-11-29T02:52:43+00:00",
+    "datadog": "2026-11-30T03:10:36+00:00",
+    "supplemental_advisories": "2026-11-30T03:11:10+00:00",
+    "osv_malicious": "2026-11-30T03:10:38+00:00",
     "osv_malicious_by_eco": {
-      "Maven": "2026-11-29T02:52:43+00:00",
-      "Go": "2026-11-29T02:52:43+00:00",
-      "NuGet": "2026-11-29T02:52:43+00:00",
-      "npm": "2026-11-29T02:52:43+00:00",
-      "PyPI": "2026-11-29T02:52:43+00:00",
-      "crates.io": "2026-11-29T02:52:43+00:00"
+      "Maven": "2026-11-30T03:10:38+00:00",
+      "Go": "2026-11-30T03:10:38+00:00",
+      "NuGet": "2026-11-30T03:10:38+00:00",
+      "npm": "2026-11-30T03:10:38+00:00",
+      "PyPI": "2026-11-30T03:10:38+00:00",
+      "crates.io": "2026-11-30T03:10:38+00:00"
     },
     "prune_withdrawn": "2026-11-11T01:44:23+00:00"
   }
